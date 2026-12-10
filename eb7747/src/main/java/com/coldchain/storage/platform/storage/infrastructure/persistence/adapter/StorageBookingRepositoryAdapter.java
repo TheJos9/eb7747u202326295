@@ -1,4 +1,4 @@
-package com.coldchain.storage.platform.storage.infrastructure.persistence.seed.persistence.adapter;
+package com.coldchain.storage.platform.storage.infrastructure.persistence.adapter;
 
 import com.coldchain.storage.platform.shared.domain.StorageCapacity;
 import com.coldchain.storage.platform.storage.application.port.StorageBookingRepository;

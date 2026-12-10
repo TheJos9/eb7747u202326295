@@ -1,4 +1,4 @@
-package com.coldchain.storage.platform.storage.infrastructure.persistence.seed.persistence;
+package com.coldchain.storage.platform.storage.infrastructure.persistence.adapter;
 
 import com.coldchain.storage.platform.shared.domain.StorageCapacity;
 import com.coldchain.storage.platform.storage.application.port.ColdRoomRepository;
@@ -10,7 +10,6 @@ import org.springframework.stereotype.Repository;
 import org.springframework.transaction.support.TransactionSynchronization;
 import org.springframework.transaction.support.TransactionSynchronizationManager;
 import java.util.*;
-import java.util.concurrent.ConcurrentHashMap;
 
 @Repository
 public class ColdRoomRepositoryAdapter implements ColdRoomRepository {
