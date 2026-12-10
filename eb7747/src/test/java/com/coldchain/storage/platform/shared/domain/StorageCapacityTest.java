@@ -1,4 +1,4 @@
-package platform.coldchain.storage.platform.shared.domain;
+package com.coldchain.storage.platform.shared.domain;
 import org.junit.jupiter.api.Test; import java.math.BigDecimal; import static org.junit.jupiter.api.Assertions.*;
 class StorageCapacityTest {
     @Test void equalityIgnoresScale(){assertEquals(new StorageCapacity(new BigDecimal("1.0"),"KG"),new StorageCapacity(new BigDecimal("1.00"),"KG"));}
