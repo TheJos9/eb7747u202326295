@@ -1,6 +1,6 @@
 package com.coldchain.storage.platform.interfaces.rest;
 
-import com.coldchain.storage.platform.u202312188.interfaces.rest.dto.ApiErrorResponse;
+import com.coldchain.storage.platform.interfaces.rest.dto.ApiErrorResponse;
 import org.springframework.context.MessageSource; import org.springframework.http.*; import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.http.converter.HttpMessageNotReadableException; import org.springframework.web.bind.annotation.*; import java.util.Locale;
 
